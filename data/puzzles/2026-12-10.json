@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-10",
+  "status": "draft",
+  "passwords": [
+    {
+      "password": "guitar2024",
+      "count": 12,
+      "note": "Pairing a favorite instrument with a year is a habit that shows up often, though this exact combination is less widespread."
+    },
+    {
+      "password": "cisco",
+      "count": 411763,
+      "note": "Short, all-lowercase, and a brand name many people type as a default for network gear and home routers."
+    },
+    {
+      "password": "zxcvbn1990",
+      "count": 500,
+      "note": "Its keyboard-row run \"zxcvbn\" plus a birth-year suffix is a habit many people share, yet the pairing is less common than plain favorites."
+    },
+    {
+      "password": "iloveyou1!",
+      "count": 7192,
+      "note": "It pairs a famous romantic phrase with \"1!\", the add-a-digit-and-symbol tweak people use to satisfy password rules."
+    },
+    {
+      "password": "breasts",
+      "count": 17789,
+      "note": "It's a plain dictionary word with no digits or symbols, the kind of single noun people pick without thinking twice."
+    }
+  ]
+}

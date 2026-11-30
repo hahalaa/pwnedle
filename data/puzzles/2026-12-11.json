@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-11",
+  "status": "draft",
+  "passwords": [
+    {
+      "password": "qw3@$d",
+      "count": 0,
+      "note": "Its keyboard-row run \"qw\" plus a symbol-swapped \"s\" makes it look random, yet it's a short, predictable shape."
+    },
+    {
+      "password": "Eagles2000",
+      "count": 371,
+      "note": "Eagles plus a trailing 2000 is a familiar sports-fan pattern, just less popular than the most common versions."
+    },
+    {
+      "password": "cook",
+      "count": 16607,
+      "note": "A short, familiar kitchen word with nothing added, so it shows up in leaked lists often."
+    },
+    {
+      "password": "hunter1",
+      "count": 504394,
+      "note": "Just a classic word with a \"1\" tacked on the end, the first thing many people type."
+    },
+    {
+      "password": "cheese1!",
+      "count": 2044,
+      "note": "A word people love plus a digit and a \"!\" tacked on the end is a very predictable pattern."
+    }
+  ]
+}

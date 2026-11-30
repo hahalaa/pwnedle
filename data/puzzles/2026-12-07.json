@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-07",
+  "status": "draft",
+  "passwords": [
+    {
+      "password": "coffee",
+      "count": 469103,
+      "note": "A single everyday word with no digits or symbols, the kind people type without thinking."
+    },
+    {
+      "password": "butterfly2000",
+      "count": 1230,
+      "note": "Word-plus-year combos like \"butterfly2000\" get reused so often that they show up in leak lists again and again."
+    },
+    {
+      "password": "7474",
+      "count": 44267,
+      "note": "Four digits that spell \"7474\" on a keypad's middle-right stretch, a short, easy pattern people reuse often."
+    },
+    {
+      "password": "Olivia2000",
+      "count": 22299,
+      "note": "A first name with a birth-year style suffix is a habit that shows up across countless sign-ups."
+    },
+    {
+      "password": "Bulls1!",
+      "count": 66,
+      "note": "Bulls plus a lone \"1!\" is a tidy sports-fan tweak, common enough to show up but not a go-to default."
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-09",
+  "status": "draft",
+  "passwords": [
+    {
+      "password": "Chelsea2025",
+      "count": 27,
+      "note": "A common name plus a current year gives it a familiar shape, but the specific pairing keeps it out of the most-used tier."
+    },
+    {
+      "password": "Sarah1!",
+      "count": 1498,
+      "note": "Just a common first name with a digit and an exclamation mark stuck on the end, a pattern people reuse constantly."
+    },
+    {
+      "password": "buddy123",
+      "count": 277049,
+      "note": "Pairing a friendly nickname with the most predictable digit run makes this one of the first combinations anyone tries."
+    },
+    {
+      "password": "diver1",
+      "count": 22744,
+      "note": "Short, common-word-plus-digit pattern: \"diver\" is a dictionary word and \"1\" is the usual single-digit tack-on."
+    },
+    {
+      "password": "stryker",
+      "count": 77747,
+      "note": "Stryker is a real surname and a well-known brand, so people pick it as a memorable word that feels like a name."
+    }
+  ]
+}

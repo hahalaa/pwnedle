@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-12",
+  "status": "draft",
+  "passwords": [
+    {
+      "password": "Opensesame2020",
+      "count": 2,
+      "note": "Opensesame2020 pairs the famous \"open sesame\" phrase with a year suffix, a combo people build often but few repeat exactly."
+    },
+    {
+      "password": "Cookie2000",
+      "count": 2024,
+      "note": "Pairing a dessert word with a round year is a habit so many people share that it shows up in leaked lists all the time."
+    },
+    {
+      "password": "sheriff",
+      "count": 52997,
+      "note": "Sheriff is a plain dictionary word with a Western-movie feel, the kind people pick without thinking twice."
+    },
+    {
+      "password": "Rangers1990",
+      "count": 214,
+      "note": "A team name plus a birth-year-style suffix is a habit, but the specific year makes it less universal than bare favourites."
+    },
+    {
+      "password": "engineer",
+      "count": 353922,
+      "note": "Plain dictionary words with no added digits or symbols are among the first things people try, so \"engineer\" tops the list."
+    }
+  ]
+}

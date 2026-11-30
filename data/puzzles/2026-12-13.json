@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-13",
+  "status": "draft",
+  "passwords": [
+    {
+      "password": "imissyou1234",
+      "count": 264,
+      "note": "Tacking a sequential \"1234\" onto a sentiment like \"imissyou\" is a common habit, yet the specific phrase keeps it from being widespread."
+    },
+    {
+      "password": "mattie",
+      "count": 101102,
+      "note": "\"mattie\" is a short, friendly name that people reuse everywhere, which makes it a go-to pick."
+    },
+    {
+      "password": "thunder2020",
+      "count": 1119,
+      "note": "A word people love paired with a year they'd naturally tack on, so it shows up in many lists."
+    },
+    {
+      "password": "bears",
+      "count": 45982,
+      "note": "Short, common, plural noun, and a familiar animal people pick for sports fandom or as a simple word."
+    },
+    {
+      "password": "charlie2025",
+      "count": 41,
+      "note": "A name plus a year is a predictable habit, so this one shows up in lists, but the specific pairing keeps it out of the most common tier."
+    }
+  ]
+}

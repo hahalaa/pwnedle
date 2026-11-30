@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-08",
+  "status": "draft",
+  "passwords": [
+    {
+      "password": "5232",
+      "count": 19982,
+      "note": "Four digits with no other twist, the sort of short numeric PIN people pick because it's easy to remember."
+    },
+    {
+      "password": "letmeinplease1",
+      "count": 728,
+      "note": "Pairing a pleading phrase with a trailing \"1\" makes it feel clever, yet the exact combination is still uncommon."
+    },
+    {
+      "password": "Dragon2025",
+      "count": 4114,
+      "note": "A favorite fantasy word plus a year tacked onto the end is a combination people reuse constantly."
+    },
+    {
+      "password": "foster",
+      "count": 130786,
+      "note": "Plain English word with no digits or symbols, the kind of dictionary name people pick and everyone else picks too."
+    },
+    {
+      "password": "Zxcvbnm2025",
+      "count": 81,
+      "note": "The keyboard run \"zxcvbnm\" on the bottom row, plus a trailing year, makes it guessable but less widely reused than plain favorites."
+    }
+  ]
+}
