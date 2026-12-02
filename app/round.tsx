@@ -637,23 +637,27 @@ export function End({ date, archive, sent, posted, number, passwords, results, a
         >
           Share result
         </button>
-        {date && !archive && <NextPuzzle date={date} />}
+        {/* T83: archive games put the Listdle line where today's countdown sits. */}
+        {date && (archive ? listdle : <NextPuzzle date={date} />)}
         <p role="status" className="text-center text-sm text-ash sm:text-left">
           {status}
         </p>
       </div>
-      {date && !archive && (
-        <p className="text-center text-sm text-ash sm:text-left">
-          enjoyed it?{" "}
-          <a href="https://listdle.com/games/pwnedle/" target="_blank" rel="noopener" className="text-bone underline underline-offset-4 focus-visible:outline-1 focus-visible:outline-offset-4 focus-visible:outline-bone">
-            rate pwnedle on listdle
-          </a>
-        </p>
-      )}
+      {date && !archive && listdle}
       {others && <Crowd c={others} total={total} sent={sent} archive={archive} />}
     </section>
   );
 }
+
+// T82: plain text, and the page loads nothing from listdle.com. Only the end screen shows it, so only finished games do.
+const listdle = (
+  <p className="text-center text-sm text-ash sm:text-left">
+    enjoyed it?{" "}
+    <a href="https://listdle.com/games/pwnedle/" target="_blank" rel="noopener" className="text-bone underline underline-offset-4 focus-visible:outline-1 focus-visible:outline-offset-4 focus-visible:outline-bone">
+      rate pwnedle on listdle
+    </a>
+  </p>
+);
 
 // T73: time left until the local midnight after `date`, in the browser's zone, the same zone the tz cookie sends (D30).
 // It checks each second so the minutes turn over on time, and shows nothing once midnight passes.
