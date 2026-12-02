@@ -29,6 +29,13 @@ export default function About() {
           </a>{" "}
           common password list, MIT licensed, copyright (c) 2018 Daniel Miessler.
         </p>
+        <p className="text-ash">
+          Pwnedle is listed on{" "}
+          <a href="https://listdle.com/games/pwnedle/" target="_blank" rel="noopener" className={link}>
+            Listdle
+          </a>
+          .
+        </p>
       </div>
       <p className="text-ash">
         When you finish the daily puzzle, your total score is added to an anonymous count of how many players got each

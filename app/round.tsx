@@ -642,6 +642,14 @@ export function End({ date, archive, sent, posted, number, passwords, results, a
           {status}
         </p>
       </div>
+      {date && !archive && (
+        <p className="text-center text-sm text-ash sm:text-left">
+          enjoyed it?{" "}
+          <a href="https://listdle.com/games/pwnedle/" target="_blank" rel="noopener" className="text-bone underline underline-offset-4 focus-visible:outline-1 focus-visible:outline-offset-4 focus-visible:outline-bone">
+            rate pwnedle on listdle
+          </a>
+        </p>
+      )}
       {others && <Crowd c={others} total={total} sent={sent} archive={archive} />}
     </section>
   );

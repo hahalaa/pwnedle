@@ -307,3 +307,17 @@ test.each([
   act(() => vi.advanceTimersByTime(1000));
   expect(text()).toBeUndefined();
 });
+
+test.each([
+  ["today's game links to listdle", {}, true],
+  ["an archive game has no listdle link", { archive: true }, false],
+])("%s (T82)", (_, extra, shown) => {
+  vi.stubGlobal("fetch", vi.fn(async () => Promise.reject(new TypeError("offline"))));
+  render(<End {...props} {...extra} results={lastRound.results} />);
+  const link = screen.queryByRole("link", { name: "rate pwnedle on listdle" });
+  if (!shown) return expect(link).toBeNull();
+  expect(link?.getAttribute("href")).toBe("https://listdle.com/games/pwnedle/");
+  expect(link?.getAttribute("target")).toBe("_blank");
+  expect(link?.getAttribute("rel")).toBe("noopener");
+  expect(link?.parentElement?.textContent).toBe("enjoyed it? rate pwnedle on listdle");
+});
