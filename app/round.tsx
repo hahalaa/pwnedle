@@ -639,11 +639,13 @@ export function End({ date, archive, sent, posted, number, passwords, results, a
         </button>
         {/* T83: archive games put the Listdle line where today's countdown sits. */}
         {date && (archive ? listdle : <NextPuzzle date={date} />)}
-        <p role="status" className="text-center text-sm text-ash sm:text-left">
+        {/* T84: on phones, today's empty status line cancels its gap and the Listdle line moves up 12px, so it sits
+            12px under the countdown, or 12px under the status message when one shows. */}
+        <p role="status" className={`text-center text-sm text-ash sm:text-left ${date && !archive ? "max-sm:empty:-mt-3" : ""}`}>
           {status}
         </p>
       </div>
-      {date && !archive && listdle}
+      {date && !archive && <div className="max-sm:-mt-3">{listdle}</div>}
       {others && <Crowd c={others} total={total} sent={sent} archive={archive} />}
     </section>
   );

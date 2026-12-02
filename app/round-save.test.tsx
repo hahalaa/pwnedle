@@ -321,6 +321,8 @@ test.each([
   expect(link.parentElement?.textContent).toBe("enjoyed it? rate pwnedle on listdle");
   const row = screen.getByRole("button", { name: "Share result" }).parentElement;
   expect(row?.contains(link)).toBe(inRow);
+  // T84: on phones only today's empty status line gives back its gap, so the Listdle line sits close to the countdown.
+  expect(screen.getByRole("status").classList.contains("max-sm:empty:-mt-3")).toBe(!inRow);
 });
 
 test.each([
