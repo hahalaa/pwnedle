@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-17",
+  "status": "draft",
+  "passwords": [
+    {
+      "password": "master1",
+      "count": 443738,
+      "note": "Tacking a single digit onto \"master\" is the first tweak nearly everyone tries."
+    },
+    {
+      "password": "yhwnqc",
+      "count": 943,
+      "note": "Six random-looking letters with no word or pattern, so it's rare only because few people happen to pick it."
+    },
+    {
+      "password": "qwertyui",
+      "count": 1342327,
+      "note": "Its letters run straight across the top keyboard row, a path almost anyone can type without thinking."
+    },
+    {
+      "password": "qqqqq",
+      "count": 96363,
+      "note": "Five identical q's is a lazy keyboard mash, the kind of filler many people type when a form demands something."
+    },
+    {
+      "password": "$0phi@",
+      "count": 3,
+      "note": "Swapping \"S\" for \"$\" and \"a\" for \"@\" in \"Sophia\" is a common substitution, which keeps this name-based guess rare rather than widespread."
+    }
+  ]
+}

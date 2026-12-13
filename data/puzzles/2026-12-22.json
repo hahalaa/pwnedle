@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-22",
+  "status": "draft",
+  "passwords": [
+    {
+      "password": "oliver",
+      "count": 1035934,
+      "note": "Oliver is a popular first name, and people often use their own or a loved one's name as a password."
+    },
+    {
+      "password": "hardware",
+      "count": 73792,
+      "note": "Plain dictionary word with no digits or symbols, so it shows up in leaked lists all the time."
+    },
+    {
+      "password": "1q2w3e4r2010",
+      "count": 38,
+      "note": "The keyboard run 1q2w3e4r is a familiar habit, and tacking on a year makes it a lot less unique than it looks."
+    },
+    {
+      "password": "jordan12",
+      "count": 200131,
+      "note": "Pairing a popular first name with a two-digit number is a habit that shows up in countless leaked lists."
+    },
+    {
+      "password": "side",
+      "count": 5499,
+      "note": "Short, ordinary English words like \"side\" get picked again and again by people who want something easy to type."
+    }
+  ]
+}

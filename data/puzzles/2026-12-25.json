@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-25",
+  "status": "draft",
+  "passwords": [
+    {
+      "password": "Dodgers2024",
+      "count": 29,
+      "note": "Pairing a sports team name with a recent year is a habit that makes this one only moderately uncommon."
+    },
+    {
+      "password": "dilbert",
+      "count": 77079,
+      "note": "A cartoon office character's name, with no extra characters, is an easy pick people reuse across many logins."
+    },
+    {
+      "password": "test",
+      "count": 1579385,
+      "note": "Four letters, and it's the first word people type when they're just checking that something works."
+    },
+    {
+      "password": "427900",
+      "count": 4401,
+      "note": "Six digits in sequence with no word in sight, the sort of number people pick because it is easy to type."
+    },
+    {
+      "password": "katie1",
+      "count": 216084,
+      "note": "A first name with a lone \"1\" tacked on is the exact shape people pick when a site demands a number."
+    }
+  ]
+}

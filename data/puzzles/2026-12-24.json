@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-24",
+  "status": "draft",
+  "passwords": [
+    {
+      "password": "lovejoy",
+      "count": 36807,
+      "note": "Lovejoy is a real English word and a familiar name from TV, so people pick it as a simple, easy-to-remember word."
+    },
+    {
+      "password": "Kevin2000",
+      "count": 21018,
+      "note": "A name plus a birth-year-style suffix is a habit so many people share that it turns up in leaked lists again and again."
+    },
+    {
+      "password": "pharao",
+      "count": 8700,
+      "note": "Pharao is a German-style spelling of pharaoh, a short ancient-Egypt word people pick because it sounds strong and is easy to remember."
+    },
+    {
+      "password": "tequila",
+      "count": 309960,
+      "note": "Tequila is a single dictionary word that people pick for its fun, easy-to-remember appeal."
+    },
+    {
+      "password": "harry2025",
+      "count": 39,
+      "note": "A name plus a recent year is a predictable pattern, so it shows up often, though not as often as the most overused passwords."
+    }
+  ]
+}

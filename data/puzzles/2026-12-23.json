@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-23",
+  "status": "draft",
+  "passwords": [
+    {
+      "password": "vector",
+      "count": 60696,
+      "note": "Plain dictionary word with no digits or symbols, so it shows up in leaked lists often."
+    },
+    {
+      "password": "cadillac",
+      "count": 156348,
+      "note": "Cadillac is a famous car brand, and a bare single dictionary word like it gets picked by almost everyone."
+    },
+    {
+      "password": "lotus",
+      "count": 48089,
+      "note": "Lotus is a short dictionary word that people pick for its simple, pretty sound, so it shows up in leaked lists often."
+    },
+    {
+      "password": "david1!",
+      "count": 1317,
+      "note": "A first name plus a \"1!\" tail is the classic add-a-digit-and-symbol habit many people use to meet password rules."
+    },
+    {
+      "password": "celtics2025",
+      "count": 0,
+      "note": "Pairing a sports team name with a year is a habit, yet this exact combination apparently never surfaced in any leak."
+    }
+  ]
+}

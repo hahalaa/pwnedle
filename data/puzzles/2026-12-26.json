@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-26",
+  "status": "draft",
+  "passwords": [
+    {
+      "password": "br0d3r",
+      "count": 8727,
+      "note": "Swapping letters for digits in \"brother\" is a substitution people reuse constantly, so it shows up often."
+    },
+    {
+      "password": "Celtic2000",
+      "count": 82,
+      "note": "Celtic plus a tidy run of zeros is a sports-fan habit, so it shows up often, just not at the top."
+    },
+    {
+      "password": "efyreg",
+      "count": 817,
+      "note": "Six random-looking letters with no word or pattern, so it only shows up a handful of times in leaked lists."
+    },
+    {
+      "password": "russian",
+      "count": 52003,
+      "note": "It's a single dictionary word with no digits or symbols, the kind of plain choice many people make."
+    },
+    {
+      "password": "sharon",
+      "count": 391157,
+      "note": "A common first name with nothing added, so it turns up in countless leaked lists."
+    }
+  ]
+}

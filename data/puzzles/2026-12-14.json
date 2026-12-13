@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-14",
+  "status": "draft",
+  "passwords": [
+    {
+      "password": "broncos1990",
+      "count": 29,
+      "note": "Pairing a team nickname with a birth-style year is a habit, though a less obvious year than most make."
+    },
+    {
+      "password": "peppers",
+      "count": 44464,
+      "note": "Plain dictionary word with no digits or symbols, so it shows up in leaked lists far more often than people expect."
+    },
+    {
+      "password": "eric",
+      "count": 104336,
+      "note": "\"eric\" is just a short first name, and people pick plain names like it constantly."
+    },
+    {
+      "password": "Purple12",
+      "count": 43419,
+      "note": "A favorite color plus \"12\" is the lazy pattern many people settle on, so it turns up often."
+    },
+    {
+      "password": "Secret!",
+      "count": 8853,
+      "note": "Capitalizing \"Secret\" and tacking on an exclamation mark is a familiar pattern people use to satisfy password rules."
+    }
+  ]
+}

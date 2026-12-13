@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-19",
+  "status": "draft",
+  "passwords": [
+    {
+      "password": "packers2024",
+      "count": 3,
+      "note": "Pairing a football team's name with a year is a habit, but adding a specific season makes this one less widespread."
+    },
+    {
+      "password": "robert",
+      "count": 1347669,
+      "note": "Just a common first name, and people pick plain names like this one constantly."
+    },
+    {
+      "password": "cartman",
+      "count": 192710,
+      "note": "\"cartman\" is a famous South Park character's name, and people pick it as a quick, familiar word."
+    },
+    {
+      "password": "gangbanged",
+      "count": 2010,
+      "note": "Crude sexual slang that people type as a joke, so it recurs in lists."
+    },
+    {
+      "password": "septembe",
+      "count": 16410,
+      "note": "Cutting \"September\" short to eight letters is a habit that shows up in many leaked lists."
+    }
+  ]
+}

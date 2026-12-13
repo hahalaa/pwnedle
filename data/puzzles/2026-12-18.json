@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-18",
+  "status": "draft",
+  "passwords": [
+    {
+      "password": "mark",
+      "count": 137562,
+      "note": "Short, common first names like \"mark\" get chosen so often, and they're typed so casually, that they sit near the top of every leaked list."
+    },
+    {
+      "password": "batman",
+      "count": 1339891,
+      "note": "Superhero names and comic-book favorites are a staple of everyday password choices, and \"batman\" is one of the most familiar."
+    },
+    {
+      "password": "sienna",
+      "count": 72393,
+      "note": "A plain first name with no added digits or symbols is the sort of choice many people settle on."
+    },
+    {
+      "password": "summer1990",
+      "count": 2578,
+      "note": "A season plus a year is a predictable pattern, so this one turns up in lists of common choices."
+    },
+    {
+      "password": "changeme1990",
+      "count": 13,
+      "note": "A familiar \"changeme\" default with a birth-year suffix is a predictable habit, yet the specific year keeps it rare."
+    }
+  ]
+}

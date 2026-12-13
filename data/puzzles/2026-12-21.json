@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-21",
+  "status": "draft",
+  "passwords": [
+    {
+      "password": "cthulhu",
+      "count": 47908,
+      "note": "A lone Lovecraft deity makes a popular pick for fans, which is why it shows up so often across leaked lists."
+    },
+    {
+      "password": "Ilovemymom2020",
+      "count": 154,
+      "note": "Sweet sentiment, but pairing \"Ilovemymom\" with a year makes it a personal combo that few others share."
+    },
+    {
+      "password": "Baseball1234",
+      "count": 8993,
+      "note": "A sports word plus the run of digits 1234 is a combo people reuse all the time."
+    },
+    {
+      "password": "wicked",
+      "count": 172935,
+      "note": "Plain dictionary words like \"wicked\" get typed by the millions, so it sits at the top of every leak list."
+    },
+    {
+      "password": "steelers2024",
+      "count": 1,
+      "note": "A team name plus a year is a predictable pattern, though the specific pairing with 2024 keeps it out of the most-used tier."
+    }
+  ]
+}

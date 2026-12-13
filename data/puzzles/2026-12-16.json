@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-16",
+  "status": "draft",
+  "passwords": [
+    {
+      "password": "drowssap",
+      "count": 389725,
+      "note": "Spelling \"password\" backwards is a trick so many people have tried that it shows up constantly."
+    },
+    {
+      "password": "puffy",
+      "count": 13483,
+      "note": "A cute, plain word like \"puffy\" gets picked up by people as a quick, memorable choice, so it shows up across many leaked lists."
+    },
+    {
+      "password": "jerk",
+      "count": 7927,
+      "note": "Short, common, insulting word that people pick as a quick, easy-to-type choice."
+    },
+    {
+      "password": "123qwe2010",
+      "count": 65,
+      "note": "It stacks the keyboard-row run \"123qwe\" with a year, a habit that shows up often but not in the most common lists."
+    },
+    {
+      "password": "Pizza1990",
+      "count": 534,
+      "note": "Pizza plus a birth-year-style suffix is a familiar shape, which is why it shows up in leaked lists rather than vanishing entirely."
+    }
+  ]
+}

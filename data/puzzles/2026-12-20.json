@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-20",
+  "status": "draft",
+  "passwords": [
+    {
+      "password": "jennifer1",
+      "count": 547832,
+      "note": "A first name with a lone \"1\" tacked on is the sort of shortcut countless people take."
+    },
+    {
+      "password": "terefon",
+      "count": 2075,
+      "note": "\"terefon\" is a misspelling of the Polish or Hungarian-style word for telephone, a habit of typing a familiar word phonetically."
+    },
+    {
+      "password": "Welcomehome2000",
+      "count": 0,
+      "note": "Its capital-W, \"home,\" and year-ending-in-2000 pattern is sentimental enough to feel safe, yet it never showed up in any leak."
+    },
+    {
+      "password": "magpie",
+      "count": 67144,
+      "note": "A single common English noun with no digits or symbols, the kind of word people grab first when making a password."
+    },
+    {
+      "password": "smith1",
+      "count": 74225,
+      "note": "Surname plus a single digit is a lazy pattern that shows up across countless accounts."
+    }
+  ]
+}

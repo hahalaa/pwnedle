@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-15",
+  "status": "draft",
+  "passwords": [
+    {
+      "password": "killer",
+      "count": 2057848,
+      "note": "Plain dictionary words like \"killer\" get picked first by people, so it shows up in huge numbers of leaked lists."
+    },
+    {
+      "password": "sheryl",
+      "count": 48408,
+      "note": "Sheryl is a plain first name, and people often pick names like it as a quick, memorable choice."
+    },
+    {
+      "password": "Pirate123",
+      "count": 7018,
+      "note": "A familiar word with the most predictable digit string tacked onto its end, a habit people fall into constantly."
+    },
+    {
+      "password": "chocolate2025",
+      "count": 32,
+      "note": "A common word plus a trailing year makes it guessable, yet the specific pairing keeps it out of the most-used lists."
+    },
+    {
+      "password": "labrador",
+      "count": 241609,
+      "note": "Dog breeds are a favourite pick, and \"labrador\" is one people type without thinking twice."
+    }
+  ]
+}
