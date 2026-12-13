@@ -1,9 +1,10 @@
 "use client";
 
 import Link from "next/link";
-import { useRef, useState } from "react";
+import { useLayoutEffect, useRef, useState } from "react";
 import { zoneToday } from "../lib/days";
 import { highlights, savedGames, stats } from "../lib/stats";
+import { enter, FADE, GROW_X } from "./enter";
 import { NavLabel } from "./nav-label";
 import { tierColor } from "./round";
 
@@ -11,6 +12,12 @@ import { tierColor } from "./round";
 export function Stats() {
   const ref = useRef<HTMLDialogElement>(null);
   const [data, setData] = useState<{ s: ReturnType<typeof stats>; h: ReturnType<typeof highlights>; today: string } | null>(null);
+
+  // T85: only the first opening that shows them animates.
+  useLayoutEffect(() => {
+    enter(ref.current!, "dialog [data-tier]", GROW_X, 400, 30);
+    enter(ref.current!, "dialog [data-row]", FADE, 200, 40);
+  }, [data]);
 
   return (
     <>
@@ -92,7 +99,7 @@ export function StatsBody({ s, h, today, onPick }: { s: ReturnType<typeof stats>
                 <h3 className="text-xs text-ash">{label}</h3>
                 <ol className="divide-y divide-line border-y border-line text-sm">
                   {days.map((d) => (
-                    <li key={d.date}>
+                    <li key={d.date} data-row>
                       <Link
                         href={d.date === today ? "/" : `/archive/${d.number}`}
                         onClick={onPick}
@@ -122,7 +129,7 @@ export function StatsBody({ s, h, today, onPick }: { s: ReturnType<typeof stats>
               ["worst miss", h.miss],
             ] as const
           ).map(([label, r]) => (
-            <div key={label} className="flex flex-col-reverse gap-1">
+            <div key={label} data-row className="flex flex-col-reverse gap-1">
               <dt className="text-xs text-ash">{label}</dt>
               {/* Results saved before T81 have no password, so they show its place in the puzzle. */}
               <dd className="break-all">
@@ -150,7 +157,7 @@ export function TierBars({ tiers, unit = "" }: { tiers: readonly (readonly [stri
         <li key={t} className="grid grid-cols-[7rem_1fr] items-center gap-3" style={{ color: tierColor(t) }}>
           <span>{t.toLowerCase()}</span>
           <span className="flex items-center gap-2">
-            <span className="h-3 bg-current" style={{ width: `${(n / most) * 100}%` }} />
+            <span data-tier className="h-3 origin-left bg-current" style={{ width: `${(n / most) * 100}%` }} />
             <span className="text-bone">
               {n}
               {unit}

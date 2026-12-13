@@ -8,6 +8,7 @@ import { tier } from "../lib/scoring";
 import { shareText } from "../lib/share";
 import { isMuted, playTier, unlockAudio } from "../lib/sound";
 import { type Game, loadGame, saveGame, savedGames, stats } from "../lib/stats";
+import { canMove, enter, FADE, GROW_X, GROW_Y, RISE } from "./enter";
 import { Christmas, Halloween, NewYear, Sticker } from "./pumpkin";
 import { TierBars } from "./stats";
 
@@ -525,10 +526,13 @@ type Scores = { counts: Record<string, number>; averages?: number[] };
 // R12: total, daily tier, per-password breakdown and share (R19). The coffee link is only in the footer (D31). Each row
 // reopens its reveal (T56). Coming `back` from one, the screen doesn't fade in again and focus returns to that row.
 // T64: how everyone did loads once the screen is up. Any failure, a 429 or a request slower than 5 s hides it, and on
-// desktop its column, held open from the first render, collapses. `sent` marks a game finished as a daily one (D51), and
-// `posted` holds the counts its POST returned in this visit (T69). Coming back to the tab reads them again.
+// desktop its column, held open from the first render, collapses. While it loads, an invisible chart and an empty line
+// hold its space at every size (T85). `sent` marks a game finished as a daily one (D51), and `posted` holds the counts
+// its POST returned in this visit (T69). Coming back to the tab reads them again.
 export function End({ date, archive, sent, posted, number, passwords, results, autoFocus, back, onOpen, theme }: { date?: string; archive?: boolean; sent?: boolean; posted?: Promise<Scores>; number: number; passwords: string[]; results: Result[]; autoFocus?: boolean; back?: number; onOpen?: (i: number) => void; theme?: string }) {
+  const ref = useRef<HTMLElement>(null);
   const [status, setStatus] = useState("");
+  const message = useRef<HTMLParagraphElement>(null);
   // null while loading; false once the read fails or the day has no players.
   const [others, setOthers] = useState<ReturnType<typeof crowd> | null | false>(null);
   const total = results.reduce((a, r) => a + r.score, 0);
@@ -559,6 +563,24 @@ export function End({ date, archive, sent, posted, number, passwords, results, a
     };
   }, [date, total, sent, posted]);
 
+  // T85: the rows enter with the screen; everything about the other players enters when the counts arrive.
+  useLayoutEffect(() => enter(ref.current!, "section ol > li", RISE, 200, 40), []);
+  useLayoutEffect(() => {
+    if (!others) return;
+    const root = ref.current!;
+    enter(root, "section [data-rank]", FADE);
+    enter(root, "section [data-crowd]", RISE);
+    enter(root, "section [data-bins] > *", GROW_Y, 400, 30);
+    enter(root, "section [data-tier]", GROW_X, 400, 30);
+    enter(root, "section [data-hardest]:not(:empty)", FADE);
+  }, [others]);
+
+  // T85: the message fades out after 5 s but keeps its space, so nothing below it moves. Reduced motion leaves it up.
+  function say(text: string) {
+    setStatus(text);
+    if (canMove()) message.current?.animate({ opacity: [0, 1, 1, 0], offset: [0, 0.04, 0.96, 1] }, { duration: 5000, fill: "forwards" });
+  }
+
   async function share() {
     // Only today's game carries the streak; archive games never count toward it (R18).
     const streak = date && !archive ? stats(savedGames(), date).current : 0;
@@ -566,14 +588,14 @@ export function End({ date, archive, sent, posted, number, passwords, results, a
     // The share sheet on phones; the clipboard on desktop, where the sheet is less familiar.
     if (navigator.share && matchMedia("(pointer: coarse)").matches) return navigator.share({ text }).catch(() => {});
     await navigator.clipboard.writeText(text).then(
-      () => setStatus("Copied to your clipboard."),
-      () => setStatus("Your browser blocked copying. Press Share result to try again."),
+      () => say("Copied to your clipboard."),
+      () => say("Your browser blocked copying. Press Share result to try again."),
     );
   }
 
   return (
     // From lg up the chart takes a column beside the breakdown, so the screen grows no taller; on phones it follows Share.
-    <section className={`flex flex-1 ${back === undefined ? "animate-enter" : ""} flex-col gap-6 sm:flex-none short:gap-4 ${column ? "lg:grid lg:grid-cols-[1fr_20rem] lg:gap-x-10" : ""}`}>
+    <section ref={ref} className={`flex flex-1 ${back === undefined ? "animate-enter" : ""} flex-col gap-6 sm:flex-none short:gap-4 ${column ? "lg:grid lg:grid-cols-[1fr_20rem] lg:gap-x-10" : ""}`}>
       {/* The daily tier sits with the total it describes, and wraps under it on narrow phones. */}
       <div className="flex flex-wrap items-end gap-x-4 gap-y-2 lg:col-span-2">
         {/* Decorative; the tier label beside it carries the meaning (R25, D41). */}
@@ -588,7 +610,11 @@ export function End({ date, archive, sent, posted, number, passwords, results, a
           <span className="size-3 bg-current" />
           {daily.toLowerCase()}
         </p>
-        {others && <p className="basis-full text-sm text-ash">{crowdLine(others, archive)}</p>}
+        {column && (
+          <p data-rank className="min-h-lh basis-full text-sm text-ash">
+            {others && crowdLine(others, archive)}
+          </p>
+        )}
       </div>
       <div className="brackets relative mx-(--bracket) border border-line">
         {theme === "halloween" && <Halloween />}
@@ -641,12 +667,12 @@ export function End({ date, archive, sent, posted, number, passwords, results, a
         {date && (archive ? listdle : <NextPuzzle date={date} />)}
         {/* T84: on phones, today's empty status line cancels its gap and the Listdle line moves up 12px, so it sits
             12px under the countdown, or 12px under the status message when one shows. */}
-        <p role="status" className={`text-center text-sm text-ash sm:text-left ${date && !archive ? "max-sm:empty:-mt-3" : ""}`}>
+        <p ref={message} role="status" className={`text-center text-sm text-ash sm:text-left ${date && !archive ? "max-sm:empty:-mt-3" : ""}`}>
           {status}
         </p>
       </div>
       {date && !archive && <div className="max-sm:-mt-3">{listdle}</div>}
-      {others && <Crowd c={others} total={total} sent={sent} archive={archive} />}
+      {column && <Crowd c={others || crowd({}, total, !!sent)} loading={!others} total={total} sent={sent} archive={archive} />}
     </section>
   );
 }
@@ -682,11 +708,11 @@ function NextPuzzle({ date }: { date: string }) {
 
 // T64: a bar per 25 points, coloured by the tier it falls in, with this player's bar marked; the tiers listed under it
 // name the colours (R25).
-function Crowd({ c, total, sent, archive }: { c: ReturnType<typeof crowd>; total: number; sent?: boolean; archive?: boolean }) {
+function Crowd({ c, loading, total, sent, archive }: { c: ReturnType<typeof crowd>; loading: boolean; total: number; sent?: boolean; archive?: boolean }) {
   const most = Math.max(...c.bins);
   const mine = Math.min(19, Math.floor(total / 25));
   return (
-    <div className="flex animate-enter flex-col gap-3 lg:col-start-2 lg:row-span-2 lg:row-start-2">
+    <div data-crowd className={`flex ${loading ? "invisible" : ""} flex-col gap-3 lg:col-start-2 lg:row-span-2 lg:row-start-2`}>
       <div className="flex items-baseline justify-between border-b border-line pb-2 text-xs text-ash">
         <h3>how everyone did</h3>
         <p>
@@ -698,11 +724,11 @@ function Crowd({ c, total, sent, archive }: { c: ReturnType<typeof crowd>; total
         <span className="absolute top-0 -translate-x-1/2 text-xs" style={{ left: `${(mine + 0.5) * 5}%` }}>
           you
         </span>
-        <div className="flex h-24 items-end gap-px border-b border-line">
+        <div data-bins className="flex h-24 items-end gap-px border-b border-line">
           {c.bins.map((n, i) => (
             <span
               key={i}
-              className={`flex-1 ${i === mine ? "outline-1 outline-offset-1 outline-bone" : ""}`}
+              className={`flex-1 origin-bottom ${i === mine ? "outline-1 outline-offset-1 outline-bone" : ""}`}
               style={{ height: `${(n / most) * 100}%`, background: tierColor(tier(i * 5)) }}
             />
           ))}
@@ -714,7 +740,10 @@ function Crowd({ c, total, sent, archive }: { c: ReturnType<typeof crowd>; total
         </div>
       </div>
       <TierBars tiers={c.tiers} unit="%" />
-      {c.averages && <p className="text-sm text-ash">{hardestLine(c.averages, archive)}</p>}
+      {/* Holds the line's height: two lines, or one where the single column is wide enough. */}
+      <p data-hardest className="min-h-[2lh] text-sm text-ash sm:max-lg:min-h-lh">
+        {c.averages && hardestLine(c.averages, archive)}
+      </p>
     </div>
   );
 }
