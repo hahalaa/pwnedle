@@ -68,7 +68,7 @@ Status key: **v1** = needed for launch, **later** = after launch.
 - **R34 (v1)** Swapping a password in a draft: `pipeline:replace <date> <index>` fetches a new candidate that keeps R3 and R5 satisfied.
 - **R35 (v1)** `pipeline:validate` checks every puzzle file against R3, R5, R30 and the note limits. CI runs it and fails the build on any error. CI also warns when any of the next 7 days is still a draft, as a review reminder.
 - **R36 (v1)** The server serves a day's puzzle whether it is approved or still a draft. Drafts have already passed the content filter and validator, so an unreviewed day goes out rather than leaving players stuck.
-- **R36a (v1)** A scheduled GitHub Action runs `pipeline:generate` weekly, validates the result and commits it, so drafts always exist 14 days ahead even if Harry forgets. The Claude API key is stored as a GitHub Actions secret. A failed run emails Harry via GitHub's failure notifications. The Action's commits follow the commit format in D17, for example `chore(puzzles): Add drafts to 2026-11-02`.
+- **R36a (v1)** A scheduled GitHub Action runs `pipeline:generate` daily (D59), validates the result and commits it, so drafts always exist 14 days ahead even if Harry forgets. The Claude API key is stored as a GitHub Actions secret. A failed run emails Harry via GitHub's failure notifications. The Action's commits follow the commit format in D17, for example `chore(puzzles): Add drafts to 2026-11-02`.
 - **R36b (v1)** Last resort only, if no file exists for today (the Action has failed for two weeks running): show "Today's puzzle is warming up, check back soon" with a link to the archive.
 - **R37 (v1)** Counts and notes are frozen once a puzzle's date has passed (D11).
 

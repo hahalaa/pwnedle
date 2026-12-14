@@ -1,9 +1,9 @@
 name: Generate puzzles
 
-# Weekly, and by hand when needed (R36a, D22).
+# Daily, so a run that GitHub skips is made up the next day (D59). Can also be started by hand (R36a).
 on:
   schedule:
-    - cron: "17 6 * * 1"
+    - cron: "17 6 * * *"
   workflow_dispatch:
 
 permissions:
