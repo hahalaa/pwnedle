@@ -1,31 +1,32 @@
 {
   "date": "2026-12-25",
-  "status": "draft",
+  "status": "approved",
+  "theme": "christmas",
   "passwords": [
     {
-      "password": "Dodgers2024",
-      "count": 29,
-      "note": "Pairing a sports team name with a recent year is a habit that makes this one only moderately uncommon."
+      "password": "Jinglebells1234",
+      "count": 10,
+      "note": "Pairing a holiday carol with a plain 1234 tail makes it guessable, yet the specific combo keeps it out of the most common lists."
     },
     {
-      "password": "dilbert",
-      "count": 77079,
-      "note": "A cartoon office character's name, with no extra characters, is an easy pick people reuse across many logins."
+      "password": "Snowball",
+      "count": 42969,
+      "note": "A winter word that doubles as a classic name for a white cat, and the capital S is its only twist."
     },
     {
-      "password": "test",
-      "count": 1579385,
-      "note": "Four letters, and it's the first word people type when they're just checking that something works."
+      "password": "angel",
+      "count": 694212,
+      "note": "A short, sweet word that doubles as a nickname and a tree topper, which makes it an easy first pick."
     },
     {
-      "password": "427900",
-      "count": 4401,
-      "note": "Six digits in sequence with no word in sight, the sort of number people pick because it is easy to type."
+      "password": "december25",
+      "count": 59229,
+      "note": "The date itself in lowercase: easy to remember, and a guess anyone could make on the day."
     },
     {
-      "password": "katie1",
-      "count": 216084,
-      "note": "A first name with a lone \"1\" tacked on is the exact shape people pick when a site demands a number."
+      "password": "Santaclaus1!",
+      "count": 156,
+      "note": "Santa's full name run together, with a capital, a digit and a symbol to satisfy the usual password rules."
     }
   ]
 }
