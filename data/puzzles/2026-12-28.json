@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-28",
+  "status": "draft",
+  "passwords": [
+    {
+      "password": "letmeinplease1234",
+      "count": 4,
+      "note": "Stacking a plea onto \"letmein\" and tacking on \"1234\" makes it feel clever, yet it still follows a familiar script."
+    },
+    {
+      "password": "hotone",
+      "count": 15959,
+      "note": "Short, dictionary-style words strung together like \"hotone\" get guessed so often that they show up across many leaked lists."
+    },
+    {
+      "password": "fortune",
+      "count": 110753,
+      "note": "Plain dictionary words like \"fortune\" top the lists because people pick them first, and so do guessing tools."
+    },
+    {
+      "password": "Winter2025",
+      "count": 997,
+      "note": "A capital W, a season, and a trailing year: a common template, but the specific year-suffix keeps it in the rare range."
+    },
+    {
+      "password": "llllll",
+      "count": 236297,
+      "note": "Six identical L's is the kind of lazy run a keyboard-mashing finger produces without thinking."
+    }
+  ]
+}

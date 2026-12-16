@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-27",
+  "status": "draft",
+  "passwords": [
+    {
+      "password": "darkness",
+      "count": 669208,
+      "note": "Plain dictionary word with no digits or symbols, so it is one of the first guesses people make."
+    },
+    {
+      "password": "heka6w2",
+      "count": 79735,
+      "note": "Short, random-looking, yet its letters and digits form a tiny pattern that many people land on independently."
+    },
+    {
+      "password": "teng",
+      "count": 2724,
+      "note": "Short, lowercase, and a bare first name like \"teng\" is a habit people repeat across many accounts."
+    },
+    {
+      "password": "Youknowit1990",
+      "count": 2,
+      "note": "Pairing a casual phrase with a birth-year-style ending makes it personal enough to feel safe, yet still an uncommon combination."
+    },
+    {
+      "password": "dabulls",
+      "count": 11760,
+      "note": "Its sports-team nickname flavor, with a plain lowercase word people pick for quick memory, makes it show up often."
+    }
+  ]
+}

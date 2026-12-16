@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-29",
+  "status": "draft",
+  "passwords": [
+    {
+      "password": "horn",
+      "count": 4701,
+      "note": "Short, common English nouns like \"horn\" get picked as quick, easy-to-remember words, so they show up in huge numbers of leaked lists."
+    },
+    {
+      "password": "Jack1!",
+      "count": 455,
+      "note": "Just a name with a digit and a bang tacked on, a shape many people use once their short base word is taken."
+    },
+    {
+      "password": "Qazwsx2025",
+      "count": 7,
+      "note": "The keyboard-column run Qazwsx is a familiar shortcut, and tacking on the year makes it a little less obvious than the bare pattern."
+    },
+    {
+      "password": "wearing",
+      "count": 3395,
+      "note": "Plain dictionary word with nothing added, so it shows up in leaked lists again and again."
+    },
+    {
+      "password": "123457",
+      "count": 389081,
+      "note": "Counting up from one to six and then skipping to seven is the kind of sequence people type without thinking."
+    }
+  ]
+}
