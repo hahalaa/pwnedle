@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-30",
+  "status": "draft",
+  "passwords": [
+    {
+      "password": "falcon2025",
+      "count": 43,
+      "note": "A common noun with a recent year tacked on gives it a pattern, but a less-trodden animal name keeps it rare."
+    },
+    {
+      "password": "Arsenal!",
+      "count": 3939,
+      "note": "A football club's name with a lone exclamation mark is a habit people repeat across many accounts."
+    },
+    {
+      "password": "woofer",
+      "count": 57959,
+      "note": "Plenty of people pick a pet-friendly word like \"woofer\" and stop there, so it shows up in leaked lists often."
+    },
+    {
+      "password": "dumbass",
+      "count": 113498,
+      "note": "Short, blunt, and a slur-style insult that people type as a quick, careless throwaway."
+    },
+    {
+      "password": "luetdi",
+      "count": 854,
+      "note": "\"luetdi\" looks like a keyboard slide with a letter swapped, so it's scattered enough to be uncommon but still typed by a few."
+    }
+  ]
+}
