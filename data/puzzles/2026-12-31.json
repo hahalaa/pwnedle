@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-31",
+  "status": "draft",
+  "passwords": [
+    {
+      "password": "deeper",
+      "count": 51511,
+      "note": "It's a plain dictionary word with no digits or symbols, the sort people pick because it sounds nice and is easy to type."
+    },
+    {
+      "password": "sausages",
+      "count": 69713,
+      "note": "A plain dictionary word with no digits or symbols, so it shows up in leaked lists far too often."
+    },
+    {
+      "password": "999999",
+      "count": 2181585,
+      "note": "Six nines in a row is the sort of run people type without thinking, since it is just the same key held down."
+    },
+    {
+      "password": "parrot",
+      "count": 103694,
+      "note": "Plain dictionary animal names like \"parrot\" get picked by people who want something easy to remember, so it shows up in huge numbers."
+    },
+    {
+      "password": "opensesame1990",
+      "count": 12,
+      "note": "A famous phrase from a folk tale, plus a birth-year-style suffix, makes this a recognizable but less-used combination."
+    }
+  ]
+}
