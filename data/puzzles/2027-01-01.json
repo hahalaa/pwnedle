@@ -1,0 +1,31 @@
+{
+  "date": "2027-01-01",
+  "status": "draft",
+  "passwords": [
+    {
+      "password": "iloveyou2025",
+      "count": 29,
+      "note": "Pairing a sweet phrase with a trailing year makes it guessable, yet this exact combo is less common than the plain version."
+    },
+    {
+      "password": "lakers1!",
+      "count": 1077,
+      "note": "Sports-team name plus a \"1!\" tail is the predictable fix people add to satisfy password rules."
+    },
+    {
+      "password": "piercing",
+      "count": 30549,
+      "note": "A plain English word with nothing added, so it shows up in leaked lists far more often than people expect."
+    },
+    {
+      "password": "berlin",
+      "count": 302309,
+      "note": "A plain city name with no digits or symbols, the kind of single dictionary word people pick first."
+    },
+    {
+      "password": "jasmine1",
+      "count": 640066,
+      "note": "Jasmine is a popular name, and tacking a single \"1\" onto the end is the most predictable way to satisfy a digit requirement."
+    }
+  ]
+}
