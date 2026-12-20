@@ -1,0 +1,31 @@
+{
+  "date": "2027-01-02",
+  "status": "draft",
+  "passwords": [
+    {
+      "password": "glover",
+      "count": 23115,
+      "note": "Glover is a real surname, and people often use it plainly as a login word, with nothing added to it."
+    },
+    {
+      "password": "imissyou2025",
+      "count": 5,
+      "note": "A sentimental phrase plus a trailing year gives it a personal shape, so it shows up in leaks far less often than generic words do."
+    },
+    {
+      "password": "Pepper2000",
+      "count": 1084,
+      "note": "Pepper plus a run of zeros is a tidy, memorable pattern that many people settle on when a site demands a number."
+    },
+    {
+      "password": "trouble1",
+      "count": 197843,
+      "note": "Just a common word with a lone \"1\" stuck on the end, the exact add-a-digit move nearly everyone makes."
+    },
+    {
+      "password": "222222",
+      "count": 2862565,
+      "note": "Six identical digits in a row is the first pattern anyone tries when a keypad feels like the only obvious choice."
+    }
+  ]
+}
