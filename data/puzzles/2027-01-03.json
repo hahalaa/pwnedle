@@ -1,0 +1,31 @@
+{
+  "date": "2027-01-03",
+  "status": "draft",
+  "passwords": [
+    {
+      "password": "rachelle",
+      "count": 107842,
+      "note": "Rachelle is a plain first name, and people often use their own name as a password."
+    },
+    {
+      "password": "Rangers2024",
+      "count": 3,
+      "note": "Rangers plus a trailing year is a very predictable pattern, yet this exact pairing is less common than the usual suspects."
+    },
+    {
+      "password": "descent",
+      "count": 15515,
+      "note": "A plain English noun with no digits or symbols, the kind of single dictionary word people pick without adding anything."
+    },
+    {
+      "password": "tri5a3",
+      "count": 857,
+      "note": "Short and patterned, \"tri5a3\" swaps letters for digits in a fragment that feels like a name, so it's uncommon but not unique."
+    },
+    {
+      "password": "William2024",
+      "count": 1358,
+      "note": "A name followed by the current year is a pattern people reuse across countless accounts, which makes it common."
+    }
+  ]
+}
