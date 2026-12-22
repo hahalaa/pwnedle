@@ -1,0 +1,31 @@
+{
+  "date": "2027-01-04",
+  "status": "draft",
+  "passwords": [
+    {
+      "password": "Qweasd2024",
+      "count": 4,
+      "note": "Qweasd is a keyboard run down the left side, and the trailing year is a common add-on, which makes it a popular but not top-tier pick."
+    },
+    {
+      "password": "matteo",
+      "count": 420865,
+      "note": "Matteo is just a first name, and people pick names they know by heart, so it shows up everywhere."
+    },
+    {
+      "password": "Cubs123",
+      "count": 814,
+      "note": "Cubs is a real team name, but adding 123 is so routine that this combo still lands in the rare pile."
+    },
+    {
+      "password": "mustang2",
+      "count": 76877,
+      "note": "Pairing a car model with a trailing digit is a habit that shows up across countless leaked lists."
+    },
+    {
+      "password": "jessica2020",
+      "count": 7366,
+      "note": "A common name paired with a trailing year, a pattern people reuse constantly across sites."
+    }
+  ]
+}
