@@ -1,0 +1,31 @@
+{
+  "date": "2027-01-05",
+  "status": "draft",
+  "passwords": [
+    {
+      "password": "Zxcvbnm2010",
+      "count": 1728,
+      "note": "The keyboard run \"zxcvbnm\" along the bottom row, tacked onto a year, is a classic easy-to-type pattern."
+    },
+    {
+      "password": "Nicole2025",
+      "count": 25,
+      "note": "A first name with a current year tacked on is a habit many people share, so it shows up often but not constantly."
+    },
+    {
+      "password": "spiderma",
+      "count": 27752,
+      "note": "It's a truncated \"spiderman\" that people type as a quick, easy-to-remember superhero password."
+    },
+    {
+      "password": "Maria",
+      "count": 74485,
+      "note": "A plain first name with no added digits or symbols, the kind of pick people make without thinking twice."
+    },
+    {
+      "password": "escape",
+      "count": 103507,
+      "note": "A plain English word with nothing added, and it's the kind of thing people type in when they're trying to stick with something simple."
+    }
+  ]
+}
