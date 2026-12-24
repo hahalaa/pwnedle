@@ -1,0 +1,31 @@
+{
+  "date": "2027-01-06",
+  "status": "draft",
+  "passwords": [
+    {
+      "password": "Welcomehome2024",
+      "count": 3,
+      "note": "Pairing a sentimental phrase like \"Welcomehome\" with a year makes it feel personal, yet that combination is still a recognizable template."
+    },
+    {
+      "password": "gregor",
+      "count": 139597,
+      "note": "Gregor is a single common first name with no added digits or symbols, so people type it constantly."
+    },
+    {
+      "password": "ninja2010",
+      "count": 3886,
+      "note": "Pairing a word people love with a year they remember is a habit that shows up across countless accounts."
+    },
+    {
+      "password": "Grace12",
+      "count": 3631,
+      "note": "Grace plus \"12\" is a name-and-number habit people repeat across many accounts."
+    },
+    {
+      "password": "wizard1!",
+      "count": 416,
+      "note": "Wizard plus a digit and a bang is a tidy fantasy-word pattern, but the specific combo still sits in few leaked lists."
+    }
+  ]
+}
