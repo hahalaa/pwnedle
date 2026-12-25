@@ -1,0 +1,31 @@
+{
+  "date": "2027-01-07",
+  "status": "draft",
+  "passwords": [
+    {
+      "password": "melina",
+      "count": 195851,
+      "note": "Melina is a popular first name, and people often use it as a password without adding anything else."
+    },
+    {
+      "password": "barcelona12",
+      "count": 57064,
+      "note": "Barcelona is a popular football club name, and tacking on \"12\" is a habit many people use."
+    },
+    {
+      "password": "Thunder1990",
+      "count": 296,
+      "note": "A common word plus a birth-year style suffix gives it a recognizable shape, but the specific pairing keeps it out of the most-used lists."
+    },
+    {
+      "password": "matrix2010",
+      "count": 13623,
+      "note": "Pairing the movie title \"matrix\" with a year is a habit so many people repeat that this combo keeps showing up."
+    },
+    {
+      "password": "Mia2025",
+      "count": 6,
+      "note": "A name plus a recent year is a predictable combo, but the specific pairing keeps it out of the most-reused tier."
+    }
+  ]
+}
