@@ -1,31 +1,32 @@
 {
   "date": "2027-01-01",
-  "status": "draft",
+  "status": "approved",
+  "theme": "newyear",
   "passwords": [
     {
-      "password": "iloveyou2025",
-      "count": 29,
-      "note": "Pairing a sweet phrase with a trailing year makes it guessable, yet this exact combo is less common than the plain version."
+      "password": "happynewyear",
+      "count": 32562,
+      "note": "The holiday greeting with its spaces taken out, so it's easy to remember and just as easy to guess."
     },
     {
-      "password": "lakers1!",
-      "count": 1077,
-      "note": "Sports-team name plus a \"1!\" tail is the predictable fix people add to satisfy password rules."
+      "password": "newbeginnings2020",
+      "count": 337,
+      "note": "Two words and a year make this long for a password, so few people land on this exact version."
     },
     {
-      "password": "piercing",
-      "count": 30549,
-      "note": "A plain English word with nothing added, so it shows up in leaked lists far more often than people expect."
+      "password": "january",
+      "count": 307288,
+      "note": "It's a birth month, a name and a plain word, so people have several reasons to pick it."
     },
     {
-      "password": "berlin",
-      "count": 302309,
-      "note": "A plain city name with no digits or symbols, the kind of single dictionary word people pick first."
+      "password": "firework1",
+      "count": 6521,
+      "note": "One dictionary word plus a 1, the smallest change that gets past a rule asking for a digit."
     },
     {
-      "password": "jasmine1",
-      "count": 640066,
-      "note": "Jasmine is a popular name, and tacking a single \"1\" onto the end is the most predictable way to satisfy a digit requirement."
+      "password": "celebrate1234",
+      "count": 22,
+      "note": "A party word with a counting run on the end, a pattern people use when a site demands numbers."
     }
   ]
 }
