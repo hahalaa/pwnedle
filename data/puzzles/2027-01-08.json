@@ -1,0 +1,31 @@
+{
+  "date": "2027-01-08",
+  "status": "draft",
+  "passwords": [
+    {
+      "password": "jeeper",
+      "count": 16681,
+      "note": "\"jeeper\" is a playful word from cartoons and slang that people pick for its cute, easy-to-type sound."
+    },
+    {
+      "password": "castillo",
+      "count": 194853,
+      "note": "Castillo is a Spanish surname, yet people pick it as a password so often it shows up in nearly every leak list."
+    },
+    {
+      "password": "Dodgers2024",
+      "count": 29,
+      "note": "Dodgers plus a year is a common sports-fan pattern, but adding the year narrows it to fewer people than a bare team name."
+    },
+    {
+      "password": "princess2010",
+      "count": 5360,
+      "note": "A familiar word plus a year tacked on the end is the sort of pairing many people settle on."
+    },
+    {
+      "password": "dirtydog",
+      "count": 18867,
+      "note": "Plain dictionary words joined together with no digits or symbols make \"dirtydog\" a predictable pick that many people land on."
+    }
+  ]
+}
