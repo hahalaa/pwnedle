@@ -1,0 +1,31 @@
+{
+  "date": "2027-01-09",
+  "status": "draft",
+  "passwords": [
+    {
+      "password": "squall",
+      "count": 113836,
+      "note": "Squall is an ordinary English weather word, so people pick it without thinking twice and it shows up in leaked lists far too often."
+    },
+    {
+      "password": "starman",
+      "count": 42227,
+      "note": "Starman is a Bowie song title, and fans plus simple word-plus-nothing picks like it show up in leaked lists again and again."
+    },
+    {
+      "password": "Celtics2024",
+      "count": 20,
+      "note": "A sports team name plus a recent year is a predictable habit, so it still stands out, though not as widely as the most common picks."
+    },
+    {
+      "password": "hockey2020",
+      "count": 903,
+      "note": "A sports word plus a year is a habit many people use, but the specific pairing keeps this one out of the most-used tier."
+    },
+    {
+      "password": "silk",
+      "count": 8183,
+      "note": "A single common English word, short and easy to guess, with nothing else added to it."
+    }
+  ]
+}
