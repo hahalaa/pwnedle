@@ -1,0 +1,31 @@
+{
+  "date": "2027-01-10",
+  "status": "draft",
+  "passwords": [
+    {
+      "password": "Lovelove2010",
+      "count": 78,
+      "note": "Doubled \"love\" plus a year-style ending is a sentimental pattern people reuse, just less universally than the most popular picks."
+    },
+    {
+      "password": "calico",
+      "count": 46622,
+      "note": "A plain dictionary word for a cat-colored fabric, the sort of single noun people pick because it's easy to recall."
+    },
+    {
+      "password": "jian",
+      "count": 3368,
+      "note": "A short, common first name with no extra characters, so it gets typed and reused constantly."
+    },
+    {
+      "password": "rxmtkp",
+      "count": 959,
+      "note": "Six random lowercase letters with no word, name or pattern to lean on, so it's hard to guess but not unheard of."
+    },
+    {
+      "password": "siemens",
+      "count": 386072,
+      "note": "Siemens is a real company name, yet people pick it as a default word, so it floods the lists."
+    }
+  ]
+}
