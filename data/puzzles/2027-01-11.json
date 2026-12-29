@@ -1,0 +1,31 @@
+{
+  "date": "2027-01-11",
+  "status": "draft",
+  "passwords": [
+    {
+      "password": "butterfly1990",
+      "count": 666,
+      "note": "A word people love paired with a birth year, a combo that shows up in plenty of personal choices but far from the top of the list."
+    },
+    {
+      "password": "Jennifer2025",
+      "count": 17,
+      "note": "A name plus the current year is a tidy habit, but this exact combo is less universal than bare words or digits."
+    },
+    {
+      "password": "smiley",
+      "count": 266746,
+      "note": "Its plain dictionary word and a cheerful face make it a favorite of people picking something easy to remember."
+    },
+    {
+      "password": "Daniel1!",
+      "count": 14942,
+      "note": "A first name with a \"1!\" tacked on is the kind of tweak people make to satisfy password rules."
+    },
+    {
+      "password": "rhubarb",
+      "count": 28125,
+      "note": "Rhubarb is a plain English word with no digits or symbols, the kind of single dictionary term many people pick without adding anything."
+    }
+  ]
+}
