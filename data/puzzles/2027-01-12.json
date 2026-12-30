@@ -1,0 +1,31 @@
+{
+  "date": "2027-01-12",
+  "status": "draft",
+  "passwords": [
+    {
+      "password": "$@r@h",
+      "count": 29,
+      "note": "Swapping letters for symbols in a short name like \"Sarah\" keeps it recognizable yet still uncommon."
+    },
+    {
+      "password": "Harry!",
+      "count": 1052,
+      "note": "A first name with a lone exclamation mark is the sort of tweak people add to meet a symbol rule, so it turns up often."
+    },
+    {
+      "password": "veritas",
+      "count": 92817,
+      "note": "Latin for \"truth\" is a motto-style word that people pick for its meaning, so it shows up in leaked lists far more than random words would."
+    },
+    {
+      "password": "legend",
+      "count": 311244,
+      "note": "Plain dictionary words like \"legend\" get picked by almost everyone, so they show up in leaked lists constantly."
+    },
+    {
+      "password": "hello123",
+      "count": 1433677,
+      "note": "Built from a greeting plus the trailing \"123\" that so many people tack onto their first pick."
+    }
+  ]
+}
