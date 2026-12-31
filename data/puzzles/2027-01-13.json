@@ -1,0 +1,31 @@
+{
+  "date": "2027-01-13",
+  "status": "draft",
+  "passwords": [
+    {
+      "password": "pictere",
+      "count": 1899,
+      "note": "Pictere is a misspelling of \"picture\" with an extra \"e\", the kind of slip people repeat across many accounts."
+    },
+    {
+      "password": "chavez",
+      "count": 73253,
+      "note": "A plain surname with no added digits or symbols, so it shows up in countless leaked lists."
+    },
+    {
+      "password": "dominion",
+      "count": 61186,
+      "note": "A plain dictionary word with no digits or symbols, so it shows up in leaked lists far too often."
+    },
+    {
+      "password": "arsenal123",
+      "count": 134332,
+      "note": "Pairing a football club's name with the simplest number sequence is a habit that shows up across countless accounts."
+    },
+    {
+      "password": "Letmeinplease2010",
+      "count": 0,
+      "note": "Its plea-style phrasing plus a trailing year makes it feel personal, yet that exact combination never surfaced in any leak."
+    }
+  ]
+}
