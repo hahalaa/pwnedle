@@ -1,0 +1,31 @@
+{
+  "date": "2027-01-14",
+  "status": "draft",
+  "passwords": [
+    {
+      "password": "qwertyuiop2025",
+      "count": 11,
+      "note": "The keyboard row qwertyuiop is a familiar sequence, but tacking on 2025 makes it a more specific, less widely reused variant."
+    },
+    {
+      "password": "devlt4",
+      "count": 822,
+      "note": "Swapping \"e\" for \"4\" on a stem like \"devl\" is a small tweak people reuse, so it shows up, but not widely."
+    },
+    {
+      "password": "yess",
+      "count": 5762,
+      "note": "Stretching \"yes\" with a doubled final letter is a reflex many people use, so it shows up in leaked lists again and again."
+    },
+    {
+      "password": "David",
+      "count": 108301,
+      "note": "A first name alone, with no digits or symbols, is the sort of word people type without thinking."
+    },
+    {
+      "password": "oatmeal",
+      "count": 42972,
+      "note": "Plain food words like \"oatmeal\" get picked by people who want something easy to remember, so they show up in leaked lists again and again."
+    }
+  ]
+}
