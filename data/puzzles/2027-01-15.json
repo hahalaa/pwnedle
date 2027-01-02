@@ -1,0 +1,31 @@
+{
+  "date": "2027-01-15",
+  "status": "draft",
+  "passwords": [
+    {
+      "password": "boss",
+      "count": 111390,
+      "note": "Short, plain, and a dictionary word that people type without thinking twice, \"boss\" sits at the top of the list."
+    },
+    {
+      "password": "secrets",
+      "count": 68604,
+      "note": "Plain dictionary word with an obvious \"s\" ending, the kind people pick because it sounds clever without feeling random."
+    },
+    {
+      "password": "riversid",
+      "count": 4682,
+      "note": "\"riversid\" is just \"riverside\" with the final e chopped off, a near-miss that people still type constantly."
+    },
+    {
+      "password": "whatever2025",
+      "count": 2,
+      "note": "A trailing year on a filler word is a pattern many people try, though \"whatever\" itself is less common than plain dictionary words."
+    },
+    {
+      "password": "111111",
+      "count": 15943966,
+      "note": "Six identical ones is the first thing anyone's thumb finds on a keypad, which is why it sits near the top of every leaked list."
+    }
+  ]
+}
